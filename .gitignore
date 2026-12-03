@@ -2,3 +2,5 @@
 database/*.db*
 node_module/
 .env
+
+node_module/
